@@ -39,7 +39,7 @@ One export contains the history of the **whole local Codex profile**, which can 
 The helper requires **Node.js 24 or later**. Have the skill folder available on both computers so you can run its scripts at either end. To use the skill in Codex, run this command from a local checkout of this repository.
 
 ```sh
-npx skills add . -a codex
+npx skills add Civilflistrait/codex-local-migration . -a codex
 ```
 
 To install directly from GitHub, use this repository’s URL in place of `.`. Add `-g` to make the skill available in all your Codex workspaces on that computer.
