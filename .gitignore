@@ -1,0 +1,25 @@
+# Windows and macOS metadata
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# Local installs from this checkout
+node_modules/
+/.agents/skills/
+/skills-lock.json
+
+# Codex profiles, chat history and attachments
+.codex/
+auth.json
+.codex-global-state.*
+sessions/
+archived_sessions/
+attachments/
+session_index.jsonl
+*.sqlite
+*.sqlite-*
+
+# Private path maps, bundle manifests and restore reports
+paths.json
+manifest.json
+migration-report.json
