@@ -11,6 +11,10 @@
 
 ![A desktop and laptop connected by a blue ribbon carrying a project folder and two chat bubbles.](assets/readme-cover.webp)
 
+```sh
+npx skills add Civilflistrait/codex-local-migration -a codex
+```
+
 If you change computers halfway through a bug fix, the old chat can tell you which fixes you already tried and why you chose the next one. Codex saves that conversation in a local profile and records where the project lives. This skill helps you take the history with you and reconnect the chat to the checkout on your new computer.
 
 ## Supported moves
@@ -39,7 +43,7 @@ One export contains the history of the **whole local Codex profile**, which can 
 The helper requires **Node.js 24 or later**. Have the skill folder available on both computers so you can run its scripts at either end. To use the skill in Codex, run this command from a local checkout of this repository.
 
 ```sh
-npx skills add Civilflistrait/codex-local-migration . -a codex
+npx skills add Civilflistrait/codex-local-migration -a codex
 ```
 
 To install directly from GitHub, use this repository’s URL in place of `.`. Add `-g` to make the skill available in all your Codex workspaces on that computer.
