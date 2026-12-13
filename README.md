@@ -11,7 +11,7 @@ Bring your local Codex chats to a new computer and reconnect them to their proje
 From a Codex workspace, use the public GitHub repository’s owner and name in place of `OWNER/REPO`. The offline helper requires **Node.js 24 or later**.
 
 ```bash
-npx skills add OWNER/REPO -a codex
+npx skills add Civilflistrait/codex-local-migration -a codex
 ```
 
 From a local checkout, use `.` in place of `OWNER/REPO`. Add `-g` to make the skill available across workspaces on that computer.
